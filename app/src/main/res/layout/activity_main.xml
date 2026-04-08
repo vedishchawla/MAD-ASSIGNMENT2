@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Assignment 2"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Notifications &amp; Background Tasks"
+            android:textSize="14sp"
+            android:textColor="#888888"
+            android:gravity="center"
+            android:paddingBottom="24dp" />
+
+        <!-- Send Instant Notification -->
+        <Button
+            android:id="@+id/btnSendNotification"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔔 Send Notification Now"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Schedule One-Time Task -->
+        <Button
+            android:id="@+id/btnOneTimeTask"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⏱️ Schedule One-Time Task (15 sec)"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Schedule Periodic Task -->
+        <Button
+            android:id="@+id/btnPeriodicTask"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔄 Start Periodic Task (15 min)"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Cancel Periodic Task -->
+        <Button
+            android:id="@+id/btnCancelTask"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="❌ Cancel All Tasks"
+            android:backgroundTint="#CF6679"
+            android:layout_marginBottom="24dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#333333"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Status -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📋 Status Log"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ready. Tap a button to begin."
+            android:textSize="14sp"
+            android:textColor="#AAAAAA"
+            android:paddingBottom="16dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#333333"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Info -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ℹ️ How it works"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Instant: Shows notification immediately\n• One-Time: WorkManager runs task after delay, sends notification\n• Periodic: WorkManager repeats task every 15 min, sends notification each time\n• Cancel: Stops all scheduled background tasks"
+            android:textSize="13sp"
+            android:textColor="#999999"
+            android:lineSpacingExtra="4dp" />
+
+    </LinearLayout>
+</ScrollView>
